@@ -1,0 +1,8 @@
+{
+  "loginUrl": "https://the-internet.herokuapp.com/login",
+  "textBoxUrl": "https://demoqa.com/text-box",
+  "productUrl": "https://automationexercise.com",
+  "webTableUrl": "https://demoqa.com/webtables",
+  "uploadUrl": "https://the-internet.herokuapp.com/upload",
+  "defaultTimeout": 30000
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Playwright_Assessment_Manjunath",
+  "version": "1.0.0",
+  "description": "Enterprise QA Automation Framework with Playwright (TypeScript) and PostgreSQL",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "login": "playwright test tests/login.spec.ts",
+    "form": "playwright test tests/form.spec.ts",
+    "product": "playwright test tests/product.spec.ts",
+    "upload": "playwright test tests/upload.spec.ts",
+    "webtable": "playwright test tests/webtable.spec.ts",
+    "report": "playwright show-report",
+    "headed": "playwright test --headed"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.0.0",
+    "dotenv": "^16.4.5",
+    "pg": "^8.12.0",
+    "playwright-html-reporter": "^0.1.11",
+    "uuid": "^10.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^20.11.0",
+    "@types/pg": "^8.11.0",
+    "typescript": "^5.3.3"
+  }
+}
